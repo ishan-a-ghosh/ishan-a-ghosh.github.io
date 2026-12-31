@@ -25,7 +25,7 @@ export const projects: Project[] = [
     title: 'Subway Pulse: MTA Demand Forecasting',
     compact: true,
     description:
-      'I forecast hourly subway ridership across 426 New York City stations. My models reduced RMSE by 72% compared with linear regression. The map shows the forecast for each station.',
+      'I forecast hourly subway ridership across 426 New York City stations. My XGBoost model reduced RMSE by 72% compared with linear regression. The map shows the forecast for each station.',
     image: {
       src: '/images/subway-train.jpg',
       alt: 'A New York City subway train streaking past a platform under fluorescent lights',
